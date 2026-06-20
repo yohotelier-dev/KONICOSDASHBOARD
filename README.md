@@ -1,0 +1,2 @@
+# KONICOSDASHBOARD
+Performance Konico Tuluá
